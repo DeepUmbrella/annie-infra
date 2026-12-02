@@ -1,0 +1,4 @@
+services:
+  backend:
+    build: !reset null
+    image: ${BACKEND_IMAGE:?Set BACKEND_IMAGE to the release or rollback image}
